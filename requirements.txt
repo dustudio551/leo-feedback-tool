@@ -1,0 +1,6 @@
+streamlit
+pandas
+xlsxwriter
+Pillow
+requests
+openpyxl
